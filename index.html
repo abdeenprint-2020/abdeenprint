@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+}
+
+header{
+background:#111827;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-right:20px;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#1e3a8a,#2563eb);
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+background:white;
+color:#2563eb;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+}
+
+.about{
+background:white;
+border-radius:15px;
+padding:30px;
+box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.work{
+height:220px;
+background:#dbeafe;
+border-radius:15px;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:22px;
+}
+
+.contact{
+background:#111827;
+color:white;
+text-align:center;
+border-radius:15px;
+padding:40px;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="#about">نبذة</a>
+<a href="#services">الخدمات</a>
+<a href="#portfolio">الأعمال</a>
+<a href="#contact">التواصل</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>اسمك هنا</h1>
+<p>المسمى الوظيفي هنا</p>
+<a href="#contact" class="btn">تواصل معي</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">نبذة عني</h2>
+
+<div class="about">
+اكتب نبذة مختصرة عنك هنا.
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">الخدمات</h2>
+
+<div class="services">
+<div class="card">
+<h3>الخدمة الأولى</h3>
+<p>وصف مختصر للخدمة.</p>
+</div>
+
+<div class="card">
+<h3>الخدمة الثانية</h3>
+<p>وصف مختصر للخدمة.</p>
+</div>
+
+<div class="card">
+<h3>الخدمة الثالثة</h3>
+<p>وصف مختصر للخدمة.</p>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2 class="section-title">معرض الأعمال</h2>
+
+<div class="portfolio">
+<div class="work">صورة عمل 1</div>
+<div class="work">صورة عمل 2</div>
+<div class="work">صورة عمل 3</div>
+<div class="work">صورة عمل 4</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>التواصل</h2>
+<br>
+<p>البريد الإلكتروني</p>
+<br>
+<p>رقم الهاتف</p>
+</div>
+</section>
+
+<footer>
+© 2026 Portfolio
+</footer>
+
+</body>
+</html>
